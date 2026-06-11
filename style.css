@@ -1,0 +1,111 @@
+/* ==========================================================================
+   Estilos para el Inventario de Accesorios de Ropa
+   ========================================================================== */
+
+/* Configuración General y Caja */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    color: #333333;
+    padding: 40px 20px;
+    line-height: 1.6;
+}
+
+/* Contenedor del Título */
+h2 {
+    font-size: 24px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-left: 5px solid #34495e;
+    padding-left: 12px;
+}
+
+/* Contenedor Responsive para la Tabla */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05), 0 1px 3px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+/* Estilos de la Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1200px; /* Evita que las columnas se compriman demasiado */
+}
+
+/* Encabezados (th) */
+th {
+    background-color: #34495e;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 13px;
+    text-transform: uppercase;
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 3px solid #2c3e50;
+    white-space: nowrap;
+}
+
+/* Celdas (td) */
+td {
+    padding: 12px 16px;
+    font-size: 14px;
+    color: #4a5568;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Filas alternas (Zebra Striping) */
+tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+/* Efecto Hover en las filas */
+tbody tr:hover {
+    background-color: #edf2f7;
+    transition: background-color 0.2s ease;
+}
+
+/* Alineación de datos según el tipo de contenido */
+/* Códigos y Fechas (Centrados) */
+td:nth-child(1),
+td:nth-child(14) {
+    text-align: center;
+    font-family: monospace;
+    font-size: 13px;
+    color: #718096;
+}
+
+/* Precios y Números de Stock (Alineados a la derecha) */
+td:nth-child(7), /* Precio */
+td:nth-child(8), /* Stock Inicial */
+td:nth-child(9), /* Entradas */
+td:nth-child(10),/* Salidas */
+td:nth-child(11) /* Stock Actual */ {
+    text-align: right;
+    font-variant-numeric: tabular-nums; /* Mantiene los números alineados verticalmente */
+}
+
+/* Destacar la columna de Stock Actual */
+td:nth-child(11) {
+    font-weight: bold;
+    color: #2b6cb0; /* Azul sutil para resaltar el stock disponible */
+}
+
+/* Tallas (Centradas) */
+td:nth-child(4) {
+    text-align: center;
+    font-weight: 500;
+}
